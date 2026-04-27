@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Track Time</string>
+    <string name="start_race">ГОНКА</string>
+    <string name="stop_race">СТОП</string>
+    <string name="current_lap">Текущий круг</string>
+    <string name="best_lap">Лучший круг</string>
+    <string name="lap">Круг %d</string>
+    <string name="no_gps">Нет GPS</string>
+    <string name="waiting_start">Нажмите ГОНКА и проедьте первый круг</string>
+    <string name="race_active">Гонка идёт…</string>
+</resources>
